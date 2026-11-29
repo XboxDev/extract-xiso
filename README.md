@@ -73,6 +73,13 @@ Extract XISO contents to a directory.
 -v                  Print version information and exit.
 ```
 
+## Graphical interface
+
+`gui/extract-xiso-gui.py` is a GTK4/libadwaita front-end that runs `extract-xiso` for you (uses `./build/extract-xiso` if present, otherwise the one on `PATH`). Needs Python 3, PyGObject, GTK 4.10+ and libadwaita 1.4+.
+```
+./gui/extract-xiso-gui.py
+```
+
 ## Building
 
 ### Requirements
